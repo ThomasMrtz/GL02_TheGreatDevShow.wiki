@@ -15,6 +15,10 @@ If you want to create a test, you can use the following function that will also 
 
 `node cli.js createTest`
 
+If you want to create or edit a vcard without makeing a test:
+
+`node cli.js makeVcard`
+
 
 To add questions to the creation list (question are added from the question bank originally set up through step 1) : 
 
